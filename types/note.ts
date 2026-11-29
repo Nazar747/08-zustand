@@ -6,3 +6,9 @@ export interface Note {
   createdAt: string;
   updatedAt: string;
 }
+
+export interface NoteCreatePayload {
+  title: string;
+  content: string;
+  tag: "Todo" | "Work" | "Personal" | "Meeting" | "Shopping";
+}
